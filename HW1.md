@@ -1,5 +1,5 @@
 # 費式數列迴圈版
-```
+```C++
 #include<bits/stdc++.h>
 using namespace std;
 
