@@ -1,5 +1,5 @@
 # 求解方程式 x^2 - 3x + 1 = 0
-此題有用chatGPT協助編寫
+使用chatGPT協助編寫 看懂並做小修正
 ### 暴力解
 ```py
 def solve_quadratic(a, b, c):
