@@ -23,4 +23,4 @@ result = solve_quadratic(a, b, c)
 print("方程式的解:", result)
 ```
 * 迭代法
-** 牛頓迭代法
+* 牛頓迭代法
