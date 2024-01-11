@@ -1,4 +1,5 @@
 # 請寫出可以列舉所有排列的程式 
+使用chatGPT協助編寫 看懂並做小修正
 * _permutations
 ```py
 def permutations(arr):
