@@ -1,3 +1,5 @@
+# power2n 的四種實作方法
+
 ```py
 # 方法 1
 def power2n_1(n):
