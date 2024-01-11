@@ -24,3 +24,35 @@ print("方程式的解:", result)
 ```
 ### 迭代法
 * 牛頓迭代法
+```py
+def f(x):
+    return x**2 - 3*x + 1
+
+def df(x):
+    return 2*x - 3
+
+def newton_method(initial_guess, tolerance=1e-6, max_iterations=100):
+    x = initial_guess
+    iterations = 0
+    
+    while abs(f(x)) > tolerance and iterations < max_iterations:
+        x = x - f(x) / df(x)
+        iterations += 1
+    
+    if abs(f(x)) <= tolerance:
+        return x
+    else:
+        print("Newton's method did not converge within the specified iterations.")
+        return None
+
+# 初始猜測值
+initial_guess = 1.0
+
+# 使用牛頓法解方程
+result = newton_method(initial_guess)
+
+# 輸出結果
+if result is not None:
+    print("方程式的解:", result)
+```
+* 
