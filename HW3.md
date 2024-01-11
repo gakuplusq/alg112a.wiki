@@ -1,4 +1,5 @@
 # 請寫出可以列舉所有排列的程式 
+* _permutations
 ```py
 def permutations(arr):
     result = []
