@@ -1,4 +1,5 @@
 # 費式數列迴圈版
+參考同學的寫法，看懂並沒有修改
 ```C++
 #include<bits/stdc++.h>
 using namespace std;
