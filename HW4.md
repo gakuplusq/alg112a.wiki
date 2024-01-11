@@ -22,3 +22,5 @@ result = solve_quadratic(a, b, c)
 # 輸出結果
 print("方程式的解:", result)
 ```
+* 迭代法
+** 牛頓迭代法
