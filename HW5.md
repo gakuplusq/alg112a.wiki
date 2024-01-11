@@ -1,6 +1,6 @@
 # 請寫一個爬山演算法程式可以找任何向量函數的山頂 
  使用chatGPT協助編寫 看懂並做小修正
-*爬山演算法（Hill Climbing Algorithm）是一種優化算法，它試圖找到一個局部最大值（或最小值）的解。
+* 爬山演算法（Hill Climbing Algorithm）是一種優化算法，它試圖找到一個局部最大值（或最小值）的解。
 ```py
 import numpy as np
 
