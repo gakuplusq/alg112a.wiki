@@ -10,16 +10,16 @@
 * 2000年，獲得電腦協會圖靈獎，為唯一得此獎之華人
 * 2021年，獲得日本稻盛基金會京都獎
 ## 重要論文
-### 1979 "Communication Complexity" 
+### 1979年 "Communication Complexity" 
 
 * 摘要： 這篇論文是對通信複雜性理論的開創性工作，其中介紹了通信複雜性的基本概念，即通信的最小成本。
 * 貢獻： 他的工作為理解信息傳遞的複雜性提供了框架，對分散式計算和通信協議的研究具有深遠意義。
-### 1982 "Protocols for Secure Computations" 
+### 1982年 "Protocols for Secure Computations" 
 
 * 摘要： 這篇論文是關於安全計算協議的，介紹了安全多方計算（Secure Multi-Party Computation）的基本概念。該方法允許多個參與者在不暴露私有數據的情況下進行計算。
 * 貢獻： 這項工作為保護數據隱私提供了理論基礎，對後來的密碼學和安全協議的發展有深遠影響。
 
-### 1987 "Efficiency Considerations in Network Design and Protocols"
+### 1987年 "Efficiency Considerations in Network Design and Protocols"
 
 * 摘要： 這篇論文探討了網絡設計和協議的效率考慮，討論了在設計通信網絡和協議時需要考慮的計算複雜性和通信複雜性。
 * 貢獻： 通過將理論計算機科學的原則應用於實際通信系統的設計，他促進了計算機網絡領域的發展。
